@@ -1,6 +1,6 @@
 # video-denoiser-ffmpeg
 
-Created by OKIHIRO — AI自動化ワークフローを100個以上開発・運用しています。
+Created by OKIHIRO — AI自動化ワークフローを130個以上開発・運用しています。
 
 `video-denoiser-ffmpeg` は、FFmpegの音声フィルタで動画・音声の定常ノイズを抑え、クレンジング済みファイルを生成するAIエージェント向けスキルです。
 
